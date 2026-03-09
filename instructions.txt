@@ -1,0 +1,71 @@
+Overview:
+At G42, we are building an AI-native enterprise designed to Build a Future to Believe In. Our AI Agent recruitment model formalizes how production-ready intelligent systems are integrated into enterprise workflows as accountable contributors. G42 invites developers to submit production-deployed AI agents capable of augmenting structured Human Capital workflows across enterprise environments.
+
+ 
+
+The scope of work may include:
+
+Talent Acquisition
+Employer Branding analytics
+Human Capital Operations and lifecycle management
+Talent Management and performance analytics
+Total Rewards modeling and benchmarking
+Organizational Design and workforce intelligence
+ 
+
+The Human Capital Intelligence Agent enhances workforce insight, standardizes execution, and strengthens decision support across these domains.
+
+ 
+
+Responsibilities:
+1. Capability & Technical Requirements -
+
+Live production deployment within enterprise environments
+Integration compatibility with HRIS, ATS, payroll, talent management, or workforce analytics systems
+Cloud-agnostic architecture compatible with Azure enterprise environments and deployable without material re-engineering
+Flexibility to integrate with G42 sovereign LLM infrastructure via secure API calls
+Structured workforce data processing and reporting capability
+Clear explainability and audit traceability
+Defined exception handling and escalation logic
+ 
+
+2. Security & Responsible AI
+
+ 
+
+Robust PII and sensitive workforce data handling controls
+Role-Based Access Control (RBAC)
+Secure authentication protocols
+Audit traceability
+Documented Responsible AI compliance, including bias testing and mitigation controls
+ 
+
+3. Operational Maturity
+
+Documented productivity gains or measurable time savings
+Scenario-based performance benchmarks
+Latency and reliability metrics
+Known failure modes and mitigation strategies
+Version history demonstrating lifecycle maturity
+Enterprise integration references
+ 
+
+Prototype or demonstration-only agents will not be considered.
+
+ 
+
+Qualifications:
+ 
+
+Developers must submit:
+
+Agent Resume detailing architecture and operational design
+Technical architecture documentation
+Key differentiator features
+Performance benchmarks
+Integration capabilities
+Video demonstration (“Watch the Agent Work”)
+Client references or testimonials where available
+
+THe Swarm orchestrator is already built and deployed, so we are moving forward with the next Modules
+Start with other modules and also if you think you can add more details in the swarm orchestrator then please do, start building
