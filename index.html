@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G42 Human Capital Intelligence</title>
+    <meta name="description" content="Production-ready AI agent for enterprise HR workflows.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Plotly.js -->
+    <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+
+    <!-- MD5 for GDPR masking -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/blueimp-md5/2.19.0/js/md5.min.js"></script>
+
+    <!-- Using Citadel core light/professional theme -->
+    <link rel="stylesheet" href="../css/styles.css?v=5">
+</head>
+
+<body>
+    <!-- App Shell -->
+    <div id="app" class="app-layout">
+        <!-- Sidebar -->
+        <aside id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-icon">G</div>
+                <div class="logo-text">
+                    <span class="logo-title">G42</span>
+                    <span class="logo-subtitle">INTELLIGENCE</span>
+                </div>
+                <span class="version-badge">v3.1</span>
+            </div>
+
+            <nav class="sidebar-nav" id="sidebar-nav">
+                <!-- Populated by JS -->
+            </nav>
+
+            <div class="sidebar-status" id="sidebar-status">
+                <!-- Populated by JS -->
+            </div>
+
+            <div class="sidebar-footer">
+                <div class="sidebar-footer-text">
+                    <span class="health-dot"></span>
+                    <span id="system-health">SYSTEM NOMINAL</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header Bar -->
+            <header class="top-bar">
+                <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">
+                    <span></span><span></span><span></span>
+                </button>
+                <div class="top-bar-info">
+                    <h1 class="top-bar-title" id="page-title">HUMAN CAPITAL AGENT</h1>
+                    <p class="top-bar-subtitle" id="page-subtitle">Sovereign LLM Production Model</p>
+                </div>
+                <div class="top-bar-actions">
+                    <div class="role-selector">
+                        <label for="role-select">Access Control:</label>
+                        <select id="role-select">
+                            <option value="Admin">Super Admin (RBAC)</option>
+                            <option value="HRBP">HR Business Partner</option>
+                            <option value="Talent">Talent Acquisition</option>
+                        </select>
+                    </div>
+                    <div class="clock" id="clock"></div>
+                </div>
+            </header>
+
+            <!-- Module Content Area -->
+            <div class="content-area" id="content-area">
+                <!-- Populated by active module JS -->
+            </div>
+
+            <!-- Footer -->
+            <footer class="app-footer">
+                <span>© 2026 G42 Enterprise</span>
+                <span class="footer-sep">•</span>
+                <span>Production Environment</span>
+                <span class="footer-sep">•</span>
+                <span>Azure Deployable Pipeline</span>
+            </footer>
+        </main>
+        <!-- Global Copilot Widget -->
+        <div id="ai-copilot-widget" class="copilot-widget closed">
+            <div class="copilot-header" onclick="toggleCopilot()">
+                <div style="display:flex; align-items:center;">
+                    <span class="health-dot"
+                        style="background:#fff; margin-right:8px; animation:pulse 2s infinite;"></span>
+                    <span style="font-weight:600; font-size:14px;">Enterprise AI Copilot</span>
+                </div>
+                <span id="copilot-toggle-icon">▲</span>
+            </div>
+            <div class="copilot-body" id="copilot-chat">
+                <div class="chat-msg ai">Hello! I am your G42 AI Copilot. I can assist with HR policies, IT approvals,
+                    or aggregate data from the Intelligence Swarm. What do you need today?</div>
+            </div>
+            <div class="copilot-input">
+                <input type="text" id="copilot-text" placeholder="Ask anything..."
+                    onkeypress="handleCopilotInput(event)">
+                <button class="btn btn-primary btn-sm" onclick="sendCopilotMsg()">Send</button>
+            </div>
+        </div>
+
+        <!-- Scripts -->
+        <script src="../js/utils/charts.js?v=5"></script>
+        <script src="js/state.js?v=5"></script>
+        <script src="js/modules/intelligence-core.js?v=5"></script>
+        <script src="js/modules/talent-acquisition.js?v=5"></script>
+        <script src="js/modules/employer-branding.js?v=5"></script>
+        <script src="js/modules/talent-management.js?v=5"></script>
+        <script src="js/modules/total-rewards.js?v=5"></script>
+        <script src="js/modules/hc-operations.js?v=5"></script>
+        <script src="js/modules/org-design.js?v=5"></script>
+        <script src="js/modules/copilot.js?v=5"></script>
+        <script src="js/app.js?v=5"></script>
+</body>
+
+</html>
